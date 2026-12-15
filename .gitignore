@@ -1,0 +1,7 @@
+# Bare arbeidsbøkene og README publiseres.
+# Alt annet i mappen (kompendiet, Reference.docx, Word-låsefiler) blir værende lokalt.
+*
+!.gitignore
+!README.md
+!colab/
+!colab/*.ipynb
