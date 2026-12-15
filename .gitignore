@@ -1,7 +1,8 @@
-# Bare arbeidsbøkene og README publiseres.
-# Alt annet i mappen (kompendiet, Reference.docx, Word-låsefiler) blir værende lokalt.
+# Bare arbeidsbøkene, kompendiet og README publiseres.
+# Alt annet i mappen (de nummererte versjonene _v1, _v2 osv., Reference.docx, Word-låsefiler) blir værende lokalt.
 *
 !.gitignore
 !README.md
 !colab/
 !colab/*.ipynb
+!Gode_data_bedre_KI.docx

@@ -2,7 +2,7 @@
 
 Colab-arbeidsbøker til elevprosjektet «Gode data, bedre KI?». Elevene merker bilder fra koloskopi: polypp eller ingen synlig polypp. Så trener de én modell på elevenes merkelapper og én på ekspertenes, og sammenligner dem på de samme testbildene.
 
-Arbeidsbøkene hører sammen med kompendiet, og tekstene i dem viser til delene der.
+Arbeidsbøkene hører sammen med [kompendiet](Gode_data_bedre_KI.docx) (Word-fil), og tekstene i dem viser til delene der.
 
 ## Arbeidsbøkene
 
