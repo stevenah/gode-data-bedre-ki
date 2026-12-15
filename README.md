@@ -14,7 +14,7 @@ Arbeidsbøkene hører sammen med kompendiet, og tekstene i dem viser til delene 
 
 Hver som klikker på en lenke, får sin egen kopi av arbeidsboken. Ingen kan endre arbeidsbøkene her. Merkingen og resultatene lagres i Google Disk, så ingenting går tapt om du lukker arbeidsboken uten å lagre den.
 
-Alle trenger en Google-konto. Arbeidsbok 1 og 2 ber Colab om en GPU. Hvis Colab kjører uten, velg Runtime → Change runtime type → GPU i menyen.
+Alle trenger en Google-konto. Første gang du kjører en celle, advarer Colab om at arbeidsboken ikke er laget av Google. Velg «Run anyway». Arbeidsbok 1 og 2 ber Colab om en GPU. Hvis Colab kjører uten, velg Runtime → Change runtime type → GPU i menyen.
 
 ## For veilederen
 
